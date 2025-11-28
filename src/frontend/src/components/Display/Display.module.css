@@ -1,0 +1,54 @@
+.displayContainer {
+  background: linear-gradient(145deg, #1c1c1e, #2c2c2e);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  position: relative;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.operation {
+  font-size: 0.875rem;
+  color: #8e8e93;
+  text-align: right;
+  margin-bottom: 0.25rem;
+}
+
+.display {
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: #ffffff;
+  text-align: right;
+  word-break: break-all;
+  font-family: 'SF Mono', 'Menlo', 'Monaco', 'Consolas', monospace;
+  transition: opacity 0.2s ease;
+}
+
+.display.loading {
+  opacity: 0.6;
+}
+
+.error {
+  color: #ff3b30;
+  font-size: 1rem;
+}
+
+.loadingIndicator {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

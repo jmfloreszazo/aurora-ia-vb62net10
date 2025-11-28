@@ -1,0 +1,12 @@
+# ===========================================
+# AURORA-IA Specification Files
+# ===========================================
+
+# Keep all specification files - do not ignore anything
+# This directory contains:
+# - intent.md - Project intent documentation
+# - spec.md - Technical specifications
+# - plan.md - Implementation plan
+# - checklist.md - Progress tracking
+# - features/ - Gherkin feature files
+# - tasks/ - Task breakdown files

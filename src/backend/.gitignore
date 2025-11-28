@@ -1,0 +1,55 @@
+# ===========================================
+# .NET Backend - Scientific Calculator API
+# ===========================================
+
+# Build output
+bin/
+obj/
+out/
+
+# NuGet
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# User-specific files
+*.rsuser
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Test Results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage/
+
+# Logs
+*.log
+[Ll]og/
+[Ll]ogs/
+
+# Secrets
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# SpecFlow generated files
+*.feature.cs

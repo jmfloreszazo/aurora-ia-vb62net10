@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ScientificCalculator.Api/ScientificCalculator.Api.csproj" />
+  <Project Path="ScientificCalculator.Core/ScientificCalculator.Core.csproj" />
+  <Project Path="ScientificCalculator.Tests/ScientificCalculator.Tests.csproj" />
+</Solution>
